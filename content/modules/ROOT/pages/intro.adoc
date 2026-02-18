@@ -1,19 +1,15 @@
 :imagesdir: ../assets/images
 = Navigating this Lab
 
-== First Step: Set Your Username!
+== First Step: Set Your User ID!
 
-Look in the box at the top of your screen. Is your username set already? If so it will look like this:
+To customize the lab experience for you, please enter your User ID in the box below and click *Set*. This will allow the lab instructions to be customized with your User ID.
 
-image::alreadyset.png[Set User ID above, 700]
+image::setuser.png[Set User ID above, width=70%]
 
-If your username is properly set, then you can move on. **If not, in the above box, enter the user ID y
-ou were assigned** like this:
+If you accidently typed the wrong user ID, just select the green recycle icon to reset it.
 
-image::setuser.png[Set User ID above, 700]
-
-This will customize the links and copy/paste code for this workshop. If you accidently type the wrong u
-sername, just select the green recycle icon to reset it.
+image::unsetuser.png[width=70%]
 
 == If you've already completed the Quarkus Basic Hands-on Lab Today
 
