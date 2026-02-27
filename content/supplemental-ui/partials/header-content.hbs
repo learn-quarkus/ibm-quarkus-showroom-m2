@@ -22,6 +22,7 @@
       document.getElementById('navbar-form-empty').style.display = "none";
       document.getElementById('navbar-form-filled').style.display = "flex";
       document.getElementById('userIdLabel').textContent = "USER ID: " + userId;
+      document.body.innerHTML = document.body.innerHTML.replace(/%ENTER_USERID_AT_TOP_OF_PAGE%/g, userId.replaceAll("@","-").replaceAll(".","-").toLowerCase());
     }
 
 
@@ -41,10 +42,11 @@
 
   <nav class="navbar">
     <div class="navbar-brand">
-      <a class="navbar-item" href="https://techzone.ibm.com" target="_blank" style="margin-left: 5%;">
-        <img src="/modules/_images/ibm-logo.png" style="width: 5em;" alt="IBM TechZone">
+      <a class="navbar-item" href="https://techzone.ibm.com/collection/ibm-quarkus/" target="_blank" style="margin-left: 5%;">
+        <img src="/content/modules/_images/ibm-logo.png" style="width: 5em;" alt="IBM TechZone">
       </a>
-      <a class="navbar-item site-title" target="__blank" style="color: #fff !important;" href="https://redhat-scholars.github.io/course-template">Basic Quarkus Hands-on Lab</a>
+      <a class="navbar-item site-title" target="__blank" style="color: #fff !important;" href="https://techzone.ibm.com/collection/ibm-quarkus/">Quarkus Fundamentals</a>
+      
     </div>
     <div id="topbar-nav" class="navbar-menu">
       <div class="navbar-end">
@@ -59,26 +61,26 @@
   </nav>
   <div class="navbar-item" style="background-color: black;float:right">
     <div id="navbar-form-empty">
-        <span >
+        <span>
           <span>
             &nbsp;
             <i style="color: orange;" class="fa fa-exclamation-triangle" aria-hidden="true"></i>
           </span>
           Your Workshop Access
         <form action="javascript:void(0);">
-          <input size="20" id="userId" type="text" placeholder="USER ID">
+          <input size="20" id="userId" type="text" placeholder="IBM USER ID">
           <button type="hidden" class="btn btn-sm" onclick="goWithCreds();">Set</button>
         </form>
         </span>
       </div>
 
-      <div  id="navbar-form-filled">
+      <div id="navbar-form-filled">
         <span>
         <span>
             Your Workshop Access:  <i alt="Clear details" title="Clear details" onclick="recycle();" style="color: green;" class="fa fa-recycle" aria-hidden="true"></i>
             <br>
             <span class="navbar-text" style="margin-left: 1rem; margin-right: 1rem;">
-              <span  id="userIdLabel"></span>
+              <span id="userIdLabel"></span>
             </span>
 
 
