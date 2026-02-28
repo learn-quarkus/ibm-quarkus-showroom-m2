@@ -390,7 +390,7 @@ You should see:
 
 == Inspect traces
 
-Reload the https://jaeger-{USER_ID}-project.{ROUTE_SUBDOMAIN}[Jaeger Query UI^]. Then, select `GET /person/swpeople` in the Operation and click **Find Traces**. 
+Reload the https://jaeger-{USER_ID}-project.{ROUTE_SUBDOMAIN}[Jaeger Query UI^]. Then, select `GET /person/swpeople` in the Operation and click **Find Traces**.
 
 image::swpeople-search.png[swpeople,800]
 

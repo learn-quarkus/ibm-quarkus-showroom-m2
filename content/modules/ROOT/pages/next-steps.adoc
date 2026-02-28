@@ -1,0 +1,11 @@
+:imagesdir: ../assets/images
+= Next Steps with Quarkus
+:experimental:
+
+== Continue Learning
+
+Continue your learning adventure with these additional Quarkus resources:
+
+* https://developer.ibm.com/components/quarkus/[Quarkus on developer.ibm.com]
+* https://quarkus.io/books/[Quarkus Books]
+* https://techzone.ibm.com/collection/ibm-quarkus[Quarkus in IBM TechZone]

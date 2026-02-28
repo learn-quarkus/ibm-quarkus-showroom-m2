@@ -1,25 +1,10 @@
 :imagesdir: ../assets/images
-= The Basics
+= Quarkus Basics
 :experimental:
 
 In this step, you will create a straightforward application serving a `hello` endpoint. To demonstrate dependency injection this endpoint uses a `greeting` bean.
 
 image::arch.png[arch,800]
-
-== Explore the IDE
-
-This workshop's IDE is based on Eclipse Che (which is in turn based on MicroSoft VS Code editor).
-
-. Explore the icons on the left for navigating between project explorer, search, version control (e.g. Git), debugging, and other plugins.  You'll use these during the course of this workshop. Feel free to select them and see what they do:
-+
-image::ds-icons.png[cdw, 500]
-+
-TIP:  If things get weird or your browser appears, you can simply reload the browser tab to refresh the view.
-
-
-. Many features of VS Code are accessed via *Command Palette*. You can see a few of the tutorials on the *Get Started* page (e.g. _Login/Provision OpenShift Cluster_, _Create Component from Devfile registries webview_, and others).
-
-TIP: If you ever need to run commands that you don't see in a menu, you can press kbd:[F1] to open the command window, or the more traditional kbd:[Control+SHIFT+P] (or kbd:[Command+SHIFT+P] on macOS).
 
 == Explore the Project
 

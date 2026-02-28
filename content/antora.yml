@@ -1,5 +1,5 @@
 name: modules
-title: Quarkus Fundamentals Hands-on Lab
+title: Quarkus Fundamentals
 version: master
 nav:
   - modules/ROOT/nav.adoc
@@ -7,7 +7,7 @@ nav:
 asciidoc:
   attributes:
     # page-toclevels: -1               # <- This will remove the TOC that appear in the right sidebar at wider resolutions
-    lab_name: "Quarkus Fundamentals Hands-on Lab"
+    lab_name: "Quarkus Fundamentals"
     release-version: master
     page-pagination: true # enables navigation at bottom of each instruction page.
     my_var: "foo"
@@ -17,7 +17,7 @@ asciidoc:
     ssh_command: ssh someone@example.com
     ROUTE_SUBDOMAIN: example.com
     MASTER_URL: api.example.com
-    USER_ID: "%USER_ID%"
+    USER_ID: "%ENTER_USERID_AT_TOP_OF_PAGE%"
     USER_PASSWORD: quarkus
     page-links:
     - url: https://ibm.com

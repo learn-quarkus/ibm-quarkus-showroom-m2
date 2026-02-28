@@ -1,5 +1,5 @@
 :imagesdir: ../assets/images
-# Access Your Development Environment
+# Web IDE Access
 
 You will use Visual Studio Code (VS Code) based on https://developers.redhat.com/products/openshift-dev-spaces/overview[Red Hat OpenShift Dev Spaces^]. **Changes to files are auto-saved every few seconds**, so you don't need to explicitly save changes.
 
@@ -8,19 +8,11 @@ You will use Visual Studio Code (VS Code) based on https://developers.redhat.com
 image::login_with_openshift.png[login,800]
 
 
-. If prompted, login with the following credentials:
+. Login using your IBM id
 
-.. *Username*: `{USER_ID}`
-.. *Password*: `{USER_PASSWORD}`
-+
-image::che-login.png[login,800]
-+
-[NOTE]
-====
-In case you see the *Authorize Access* page as below, select *Allow selected permissions* button.
+. Click on the *Allow selected permissions* button when prompted
 
 image::auth-access.png[auth-access, 800]
-====
 
 . The next page will display progess as devspaces is *Starting workspace quarkus-workshop*. It takes about *60* seconds to finish the process.
 +
@@ -31,12 +23,7 @@ image::starting-workspace.png[ds, 800]
 +
 image::trust-author.png[ds, 800]
 
-. if prompted with this popup, choose `Start your workspace` to access your workspace
-+
-image::starting-workspace-info.png[ds, 800]
-
-
-. In a few seconds, you'll be placed in the workspace.
+. In a few seconds, you will have access to your own web-based IDE
 +
 image::ds-workspace.png[ds, 800]
 .. Click on `Trust Publishers & Install` when prompted.
@@ -47,9 +34,21 @@ image::ds-trust-pub-popup.png[ds, 800]
 +
 image::ds-trust-popup.png[ds, 800]
 
+== Explore the IDE
 
-. Keep this browser tab open throughout the course of this workshop. 
+This workshop's IDE is based on Eclipse Che (which is in turn based on MicroSoft VS Code editor).
+
+. Explore the icons on the left for navigating between project explorer, search, version control (e.g. Git), debugging, and other plugins.  You'll use these during the course of this workshop. Feel free to select them and see what they do:
 +
-TIP: If things get weird, you can simply reload the browser tab to refresh the view.
+image::ds-icons.png[cdw, 500]
++
+TIP:  If things get weird or your browser appears, you can simply reload the browser tab to refresh the view.
+
+
+. Many features of VS Code are accessed via *Command Palette*. You can see a few of the tutorials on the *Get Started* page (e.g. _Login/Provision OpenShift Cluster_, _Create Component from Devfile registries webview_, and others).
+
+TIP: If you ever need to run commands that you don't see in a menu, you can press kbd:[F1] to open the command window, or the more traditional kbd:[Control+SHIFT+P] (or kbd:[Command+SHIFT+P] on macOS).
+
+. Keep this browser tab open throughout the course of this workshop.
 
 Ready? Let's go!
