@@ -35,7 +35,7 @@ you will see:
 %prod.quarkus.openshift.route.tls.termination=edge
 %prod.quarkus.openshift.route.tls.insecure-edge-termination-policy=Allow
 quarkus.openshift.deployment-kind=Deployment
-quarkus.container-image.group={user}-quarkus
+quarkus.container-image.group={USER_ID}-quarkus
 quarkus.container-image.registry=image-registry.openshift-image-registry.svc:5000
 ----
 
@@ -98,7 +98,7 @@ The above `curl` command constructs the URL to your running app on the cluster u
 hello quarkus-on-openshift
 ----
 
-. Now that your app is deployed to OpenShift you can also see it in the https://console-openshift-console.{openshift_cluster_ingress_domain}[OpenShift Console^]. Login with `{user}/{password}`
+. Now that your app is deployed to OpenShift you can also see it in the https://console-openshift-console.{ROUTE_SUBDOMAIN}[OpenShift Console^]. Login with `{USER_ID}/{password}`
 +
 image::che-login.png[login,700, link=self,window=blank]
 
@@ -106,7 +106,7 @@ image::che-login.png[login,700, link=self,window=blank]
 +
 image::loggedin-console.png[devperspective, link=self,window=blank]
 
-. Select the `{user}-quarkus` project to view Overview of the project:
+. Select the `{USER_ID}-quarkus` project to view Overview of the project:
 +
 image::quarkus-project-overview.png[project,700, link=self,window=blank]
 
@@ -138,7 +138,7 @@ This is the same output you saw earlier when you ran it "locally" with its super
 image::routelink.png[logs,40%, link=self,window=blank]
 . This will open a new tab in your browser with the URL to your app, and append `/hello` endpoint to the end of the URL to access the endpoint.
 +
-You can also access the URL by clicking on this link: https://people-{user}-quarkus.{openshift_cluster_ingress_domain}/hello[hello endpoint^]
+You can also access the URL by clicking on this link: https://people-{USER_ID}-quarkus.{ROUTE_SUBDOMAIN}/hello[hello endpoint^]
 +
 You should see the output `hi production quarkus!`:
 +

@@ -79,7 +79,7 @@ Compared to vanilla JAX-RS, with Quarkus there is no need to create an `Applicat
 +
 [source, properties,role="copypaste",subs="attributes"]
 ----
-%dev.quarkus.dev-ui.hosts={user}-quarkus-workshop-index-webpage.{openshift_cluster_ingress_domain}
+%dev.quarkus.dev-ui.hosts={USER_ID}-quarkus-workshop-index-webpage.{ROUTE_SUBDOMAIN}
 ----
 +
 NOTE: Note that the changes will be automatically saved in the IDE.
@@ -164,16 +164,16 @@ This will also listen for a debugger on port `5005`. If you want to wait for the
 +
 [source, shell, role="copypaste",subs="attributes"]
 ----
-sh scripts/deploy-people.sh {user}
+sh scripts/deploy-people.sh {USER_ID}
 ----
 
 . Wait for the script to complete before continuing.
 
-. When the script completes, the app is deployed to OpenShift. You can see it in the https://console-openshift-console.{openshift_cluster_ingress_domain}[OpenShift Console^]. Login with your assigned username and password (e.g. `{user}/{password}`):
+. When the script completes, the app is deployed to OpenShift. You can see it in the https://console-openshift-console.{ROUTE_SUBDOMAIN}[OpenShift Console^]. Login with your assigned username and password (e.g. `{USER_ID}/{password}`):
 +
 image::che-login.png[login,700, link=self,window=blank]
 
-. Once logged in, select the name of your project (`{user}-quarkus`):
+. Once logged in, select the name of your project (`{USER_ID}-quarkus`):
 +
 image::ocpproj.png[project,700, link=self,window=blank]
 
@@ -195,6 +195,6 @@ You have to restore the following configuration to `application.properties` in t
 
 [source, properties,role="copypaste",subs="attributes"]
 ----
-%dev.quarkus.dev-ui.hosts={user}-quarkus-workshop-index-webpage.{openshift_cluster_ingress_domain}
+%dev.quarkus.dev-ui.hosts={USER_ID}-quarkus-workshop-index-webpage.{ROUTE_SUBDOMAIN}
 ----
 ====

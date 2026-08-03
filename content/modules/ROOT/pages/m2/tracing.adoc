@@ -35,7 +35,7 @@ Each component (microservice) in a distributed trace will contribute its own spa
 
 Tempo is installed and managed through its Kubernetes Operator (just like AMQ Streams and Kafka that you used in previous exercises).
 
-Under **Ecosystem** in the https://console-openshift-console.{openshift_cluster_ingress_domain}/topology/ns/{user}-quarkus[sidebar menu^], click on **Installed Operators** and then select **TempoMonolithic**
+Under **Ecosystem** in the https://console-openshift-console.{ROUTE_SUBDOMAIN}/topology/ns/{USER_ID}-quarkus[sidebar menu^], click on **Installed Operators** and then select **TempoMonolithic**
 
 image::operators-list.png[operators,800, link=self,window=blank]
 
@@ -66,11 +66,11 @@ spec:
 
 Click the *Create* button to deploy your new `TempoMonolithic` instance.
 
-This will create a new `TempoMonolithic` Kubernetes object in your namespace, triggering the Operator to deploy Tempo. In the https://console-openshift-console.{openshift_cluster_ingress_domain}/topology/ns/{user}-quarkus[Topology View^] you'll see Tempo spin up:
+This will create a new `TempoMonolithic` Kubernetes object in your namespace, triggering the Operator to deploy Tempo. In the https://console-openshift-console.{ROUTE_SUBDOMAIN}/topology/ns/{USER_ID}-quarkus[Topology View^] you'll see Tempo spin up:
 
 image::jaegerspin.png[spin, 600, link=self,window=blank]
 
-Tempo exposes its data at different ports for different protocols. Most interactions involve the HTTP collector at `tempo-tempo:3200` but other protocols like gRPC are also supported on different ports. You can see them by clicking on the https://console-openshift-console.{openshift_cluster_ingress_domain}/k8s/ns/{user}-quarkus/services/tempo-tempo[Service details^]:
+Tempo exposes its data at different ports for different protocols. Most interactions involve the HTTP collector at `tempo-tempo:3200` but other protocols like gRPC are also supported on different ports. You can see them by clicking on the https://console-openshift-console.{ROUTE_SUBDOMAIN}/k8s/ns/{USER_ID}-quarkus/services/tempo-tempo[Service details^]:
 
 image::jaegersvcs.png[spin, 700, link=self,window=blank]
 
@@ -174,7 +174,7 @@ oc rollout status -w deployment/people
 
 == Trigger traces
 
-You'll need to trigger some HTTP endpoints to generate traces. Access the https://people-{user}-quarkus.{openshift_cluster_ingress_domain}/datatable.html[graphical person browser powered by the DataTables library we created earlier^].
+You'll need to trigger some HTTP endpoints to generate traces. Access the https://people-{USER_ID}-quarkus.{ROUTE_SUBDOMAIN}/datatable.html[graphical person browser powered by the DataTables library we created earlier^].
 
 Exercise the table a bit by paging through the entries and using various search terms to force several RESTful calls back to our app:
 
@@ -182,9 +182,9 @@ image::paging.png[paging,600, link=self,window=blank]
 
 == Inspect traces
 
-Open the https://tempo-tempo-jaegerui-{user}-quarkus.{openshift_cluster_ingress_domain}[Jaeger Query UI^]. By default, Tempo offers a Jaeger UI that uses the same login details as OpenShift, so click the **Login with OpenShift** button and enter your credentials:
+Open the https://tempo-tempo-jaegerui-{USER_ID}-quarkus.{ROUTE_SUBDOMAIN}[Jaeger Query UI^]. By default, Tempo offers a Jaeger UI that uses the same login details as OpenShift, so click the **Login with OpenShift** button and enter your credentials:
 
-* **Username**: `{user}`
+* **Username**: `{USER_ID}`
 * **Password**: `{password}`
 
 Then, click **Allow Selected Permissions** to allow Tempo to access your account details. You'll end up on the Jaeger query page. Using the menu on the left, select the `people` Service, and click **Find Traces**. Jaeger will show the collected traces on the right:
@@ -407,7 +407,7 @@ You should see:
 
 == Inspect traces
 
-Reload the https://tempo-tempo-jaegerui-{user}-quarkus.{openshift_cluster_ingress_domain}[Jaeger Query UI^]. Then, select `GET /person/swpeople` in the Operation and click **Find Traces**.
+Reload the https://tempo-tempo-jaegerui-{USER_ID}-quarkus.{ROUTE_SUBDOMAIN}[Jaeger Query UI^]. Then, select `GET /person/swpeople` in the Operation and click **Find Traces**.
 
 image::swpeople-search.png[swpeople,800, link=self,window=blank]
 

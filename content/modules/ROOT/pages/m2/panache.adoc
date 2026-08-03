@@ -601,7 +601,7 @@ Adding 1k entries will make startup time artificially high, around 1 second.
 
 Our production environment needs a "real" database so let's deploy a Postgres database to OpenShift. 
 
-. Access the https://console-openshift-console.{openshift_cluster_ingress_domain}/topology/ns/{user}-quarkus[OpenShift console^]. If needed, login *{user} / {password}*
+. Access the https://console-openshift-console.{ROUTE_SUBDOMAIN}/topology/ns/{USER_ID}-quarkus[OpenShift console^]. If needed, login *{USER_ID} / {password}*
 
 . Select **Software Catalog**, under **Ecosystem** on the left.
 +
@@ -613,7 +613,7 @@ image::db-postgres.png[postrgesdb, 700, link=self,window=blank]
 
 . Select *Instantiate Template* and fill in the following fields, leaving the others as their default values:
 +
-* **Namespace** (the first one): Select `{user}-quarkus`
+* **Namespace** (the first one): Select `{USER_ID}-quarkus`
 * **Memory Limit** : Keep the default `512Mi`.
 * **Namespace** (the _second_ one): `openshift`
 * **Database Service Name**: `postgres-database`
@@ -634,7 +634,7 @@ oc label dc/postgres-database app.kubernetes.io/part-of=people --overwrite && \
 oc annotate deployment/people app.openshift.io/connects-to=postgres-database --overwrite
 ----
 
-. This will deploy the database to our new project. Select the https://console-openshift-console.{openshift_cluster_ingress_domain}/topology/ns/{user}-quarkus?view=graph[Topology View^] to see it:
+. This will deploy the database to our new project. Select the https://console-openshift-console.{ROUTE_SUBDOMAIN}/topology/ns/{USER_ID}-quarkus?view=graph[Topology View^] to see it:
 +
 image::database-deployment.png[inventory_db_deployments, 700, link=self,window=blank]
 
@@ -671,7 +671,7 @@ oc label dc/postgres-database app.kubernetes.io/part-of=people --overwrite && \
 oc annotate deployment/people app.openshift.io/connects-to=postgres-database --overwrite
 ----
 
-. Back on the https://console-openshift-console.{openshift_cluster_ingress_domain}/topology/ns/{user}-quarkus[Topology View^], make sure it's done deploying (dark blue circle):
+. Back on the https://console-openshift-console.{ROUTE_SUBDOMAIN}/topology/ns/{USER_ID}-quarkus[Topology View^], make sure it's done deploying (dark blue circle):
 +
 [NOTE]
 ====
@@ -691,7 +691,7 @@ Now that we have our app running on OpenShift, let's see what we can do.
 curl -s $(oc get route people -o=go-template --template='{{ .spec.host }}')/person/birth/before/2000 | jq
 ----
 
-. Next, access the http://people-{user}-quarkus.{openshift_cluster_ingress_domain}/datatable.html[graphical person browser powered by the DataTables library^]. It should look like:
+. Next, access the http://people-{USER_ID}-quarkus.{ROUTE_SUBDOMAIN}/datatable.html[graphical person browser powered by the DataTables library^]. It should look like:
 +
 image::datatable.png[datatable,800, link=self,window=blank]
 
