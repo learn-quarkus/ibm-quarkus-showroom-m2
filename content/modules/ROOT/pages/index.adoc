@@ -1,17 +1,59 @@
-= {lab_name}
+:imagesdir: ../../assets/images
 
-== What is Quarkus?
-:experimental:
-:imagesdir: ../assets/images
-
-image::logo.png[quarkus-logo, 900]
+= What is Quarkus?
+:navtitle: What is Quarkus?
 
 Quarkus is a Kubernetes Native Java stack tailored for GraalVM & OpenJDK HotSpot, crafted from the best of breed Java libraries and standards. Amazingly fast boot time, incredibly low RSS memory (not just heap size!) offering near instant scale up and high density memory utilization in container orchestration platforms like Kubernetes. Quarkus uses a technique called https://quarkus.io/container-first[compile time boot^] and offers a unified imperative and reactive programming model and a number of other https://quarkus.io/developer-joy/[developer features^] like Live Reload to bring _real joy_ to your development.
 
-*IBM* offers the fully supported https://www.ibm.com/products/enterprise-build-of-quarkus[IBM Enterprise Build of Quarkus^] with support and maintenance of Quarkus. In this workhop, you will use Quarkus to develop Kubernetes-native microservices and deploy them to OpenShift.
+Red Hat offers the fully supported https://access.redhat.com/products/quarkus/[Red Hat build of Quarkus^] with support and maintenance of Quarkus. In this workshop, you will use Quarkus to develop Kubernetes-native microservices and deploy them to OpenShift.
 
-Throughout this lab you'll discover how Quarkus can make your development of cloud native apps faster and more productive.
+Throughout this lab, you'll discover how Quarkus can make your development of cloud native apps faster and more productive.
+
 
 == Workshop Overview
 
-TODO: describe the upcoming content sections, time expectations per section, list of takeaways
+This workshop is divided into two modules that progressively build your Quarkus expertise:
+
+[cols="a,a",options="header"]
+|===
+|Module 1: Basic Quarkus Development |Module 2: Advanced Quarkus Development
+
+|*Duration:* ~1.5 hours
+|*Duration:* ~1.5 hours
+
+|*Topics Covered:*
+
+* *Quarkus Dev Mode & Live Coding* for instant code reload without an application restart
+* Manage *application dependencies* and component lifecycle using CDI
+* *Testing & Continuous Testing* as you code
+* *Debug* applications easily with breakpoints and real-time inspection
+* Compile applications to *native executables using GraalVM* for faster startup and lower memory footprint
+* Add *health checks and externalize configuration* for cloud-native deployments
+* Package and deploy your *containerized application* to Red Hat OpenShift
+
+|*Topics Covered:*
+
+* Discover and add new capabilities to your application using the *Quarkus extension ecosystem*
+* Simplify database operations with *Hibernate ORM with Panache*
+* Auto-generate interactive API documentation with *OpenAPI and Swagger UI*
+* *Asynchronous Messaging* between application components using reactive messaging
+* Build *event-driven microservices* with Apache Kafka and reactive programming
+* Expose *application metrics for monitoring* with Prometheus and Grafana using Micrometer
+* *Distributed Tracing* to track and visualize requests across distributed microservices 
+* *API Security* to Protect REST endpoints with JWT authentication and role-based access control
+
+|*Key Takeaways:*
+
+* Master Quarkus developer productivity features
+* Build and test cloud-native applications
+* Deploy containerized apps to OpenShift
+* Leverage GraalVM for native compilation
+
+|*Key Takeaways:*
+
+* Implement data persistence patterns
+* Build reactive, event-driven microservices
+* Add observability to production apps
+* Secure APIs with modern authentication
+
+|===
