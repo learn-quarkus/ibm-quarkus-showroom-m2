@@ -17,7 +17,7 @@ Retrieve the list of possible extensions using the Maven plugin. Run this in the
 mvn quarkus:list-extensions
 ----
 
-You can see the list of ~538 different extensions available to you in the output:
+You can see the list of over 700 different extensions available to you in the output:
 
 [source,none]
 ----

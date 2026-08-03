@@ -169,11 +169,11 @@ sh scripts/deploy-people.sh {USER_ID}
 
 . Wait for the script to complete before continuing.
 
-. When the script completes, the app is deployed to OpenShift. You can see it in the https://console-openshift-console.{ROUTE_SUBDOMAIN}[OpenShift Console^]. Login with your assigned username and password (e.g. `{USER_ID}/{password}`):
+. When the script completes, the app is deployed to OpenShift. You can see it in the https://console-openshift-console.{ROUTE_SUBDOMAIN}[OpenShift Console^]. Login with your IBM credentials:
 +
 image::che-login.png[login,700, link=self,window=blank]
 
-. Once logged in, select the name of your project (`{USER_ID}-quarkus`):
+. Once logged in, select the name of your project (`{USER_ID}-project`):
 +
 image::ocpproj.png[project,700, link=self,window=blank]
 
